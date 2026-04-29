@@ -1,0 +1,69 @@
+# Artefatos compilados e gerados
+*.pyd
+*.pyd.*
+*.c
+*.so
+*.dll
+*.o
+*.a
+
+# Build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# Backups
+*.bak
+*.backup
+backups/
+bkp/
+
+# Cache
+.cache/
+*.cache
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets and local runtime state
+config/arconfig.cfg
+config/credentials.json
+config/token.pickle
+config/secret.key
+secret.key
+certs/
+data/xmls/
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+

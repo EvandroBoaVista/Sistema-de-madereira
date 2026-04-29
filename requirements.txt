@@ -1,0 +1,38 @@
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Flask-Migrate==4.0.5
+PyMySQL==1.1.2
+python-dotenv==1.0.0
+email-validator==2.3.0
+Flask-Login==0.6.3
+Flask-WTF==1.2.2
+WTForms==3.1.0
+Flask-Limiter==4.0.0
+flask-talisman==1.1.0
+pyOpenSSL==25.3.0
+pystray==0.19.5
+pillow==11.3.0
+xmltodict==1.0.2
+waitress==3.0.2
+cryptography==46.0.2
+qrcode==7.4.2
+xhtml2pdf==0.2.8
+reportlab>=4.0
+
+# Módulo Fiscal - NF-e
+# Bibliotecas para manipulação de XML e assinatura digital
+lxml==6.0.2
+signxml==4.2.0
+requests==2.32.5
+APScheduler==3.10.4
+
+# Google Drive Backup
+google-api-python-client==2.111.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# Relatórios Fiscais
+brazilfiscalreport
+fpdf2
+
+
